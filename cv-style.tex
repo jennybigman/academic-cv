@@ -1,6 +1,4 @@
-\usepackage{titlesec}
-
-\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
-\titlespacing*{\section}{0pt}{1em}{0.4em}
+\setkomafont{subsection}{\large\bfseries}
+\RedeclareSectionCommand[beforeskip=1em,afterskip=0.4em]{subsection}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.3em}
