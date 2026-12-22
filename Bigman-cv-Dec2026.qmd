@@ -1,0 +1,578 @@
+---
+title: "Jennifer Sarah Bigman, PhD"
+format:
+  pdf:
+    documentclass: article
+    papersize: letter
+    fontsize: 10pt
+    geometry:
+      - top=0.68in
+      - bottom=0.7in
+      - left=0.75in
+      - right=0.75in
+    pdf-engine: xelatex
+    colorlinks: true
+    linkcolor: NavyBlue
+    urlcolor: NavyBlue
+    number-sections: false
+    include-in-header: cv-style.tex
+    keep-tex: false
+---
+
+[Website](https://jennybigman.github.io) · [Google Scholar](https://tinyurl.com/gs-jbigman) · [GitHub](https://github.com/jennybigman)  
+[jennifersbigman@gmail.com](mailto:jennifersbigman@gmail.com) · [jbigman@udel.edu](mailto:jbigman@udel.edu)
+
+# Professional Appointments
+
+2025–present
+:   Assistant Professor, Fisheries and Conservation, School of Marine Science and Policy, University of Delaware
+
+2024–2025
+:   Fish Biologist, National Oceanic and Atmospheric Administration (NOAA) Fisheries Office of Science and Technology
+
+2022–2024
+:   National Science Foundation (NSF) Postdoctoral Research Fellow in Biology (PRFB), NOAA Alaska Fisheries Science Center (AFSC)
+
+2021–2022
+:   National Research Council (NRC) Postdoctoral Associate, NOAA AFSC
+
+2014
+:   California State Sea Grant Fellow, Delta Science Program
+
+# Scientific Advisory and Leadership Appointments
+
+2026–present
+:   Member, Mid-Atlantic Fishery Management Council Scientific and Statistical Committee
+
+2025–present
+:   Co-chair, International Council for the Exploration of the Seas (ICES) Working Group “Impacts of Warming on Growth and Fisheries Yields”
+
+2013–2021
+:   Member, International Union for the Conservation of Nature (IUCN) Shark Specialist Group, Northeast Pacific
+
+# Education
+
+2021
+:   PhD Biology, Simon Fraser University; Advisor: Nick Dulvy
+
+2013
+:   MSc Marine Science, Moss Landing Marine Laboratories; Advisor: Dave Ebert
+
+2009
+:   BSc Marine Biology, University of North Carolina Wilmington, *summa cum laude*
+
+# Publications
+
+## Peer-Reviewed Publications
+
+*\* Undergraduate or graduate mentee*
+
+2026
+:   **Bigman JS,** Kearney KA, & Holsman KK. Bias correction for integrated climate projection modeling. *Environmental Modelling and Software, 107286.* DOI: [10.1016/j.envsoft.2026.107286](https://doi.org/10.1016/j.envsoft.2026.107286)
+
+2026
+:   Karp MA, Bryan MD, McGilliard CR, **Bigman JS**, Barbeaux SJ, Curti KL, Field JC, Haltuch MA, Hulson PJF, Ianelli JN, Miller TJ, Sagarese SR, and Spies I. Integrating environmental considerations in the stock assessment process: Lessons learned from U.S. case studies and future directions. *ICES Journal of Marine Science, 83*(11), fsag225. DOI: [10.1093/icesjms/fsag225](https://doi.org/10.1093/icesjms/fsag225)
+
+2026
+:   **Bigman JS,** Barnett, LAK, Thorson JT, Anderson SC, Oke K, Kearney KA, Pilcher D, Cheng W, Goldstein E, Matta B, Holsman KK, & Rogers LA. Changes in body size with age do not follow the temperature-size rule. *Global Ecology and Biogeography, 2026 35:e70238.*
+
+2026
+:   Barrowclift E., **Bigman, J.S**., Digel, E.D., Berggren, P., and Dulvy, N.K. Offspring size resolved a population growth paradox in rays and skates. *Fish and Fisheries*. DOI: [10.1101/2024.01.02.573919](https://doi.org/10.1101/2024.01.02.573919)
+
+2026
+:   Rogers LA, Axler KE, **Bigman JS**. Widespread phenological shifts with temperature in Alaska's marine fishes. *Global Change Biology, 32(1), e70708.*
+
+2025
+:   Audzijonyte A, Anderson KH, Atkinson D, **Bigman JS**, Blanchard, JL, Coghlan AR, Heather F, Lindmark M, Morrongiello JR, & Pauly, D*.* [Which Body Size Metrics Should Be Used for Assessing Temperature Impacts on Fish Growth and Size?](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QV_j91EAAAAJ&sortby=pubdate&citation_for_view=QV_j91EAAAAJ:e5wmG9Sq2KIC) *Global Change Biology,* 31(6), e70296.
+
+2024
+:   VanderWright WJ, **Bigman JS**, Iliou AS, & Dulvy NK. Ecological lifestyle and gill slit height across sharks. *Royal Society Open Science, 11 (5), 231867.*
+
+2024
+:   Gravel S, **Bigman JS**, Pardo S, Wong S, & Dulvy NK. Metabolism, population growth, and the fast-slow life history continuum of marine fishes. *Fish and Fisheries, 25(2):349-361.  *
+
+2023
+:   Prinzing TS\*, **Bigman JS**, Skelton ZR, Dulvy NK, & Wegner, NC. The allometric scaling of oxygen supply and demand in the California Horn Shark, *Heterodontus francisci. Journal of Experimental Biology, 226(15).*
+
+2023
+:   **Bigman JS**, Laurel B, Kearney K, Hermann A, Holsman K, Cheng W, & Rogers LA. Predicting Pacific cod spawning habitat in a changing climate. *ICES Journal of Marine Science*, 82(1), fsad096.
+
+2023
+:   **Bigman JS** Wegner NC, & Dulvy NK. Gills, growth, and activity level across fishes. *Fish & Fisheries. Fish and Fisheries, 24:730-743.*
+
+2023
+:   Barrowclift E, Gravel SM, Pardo SA, **Bigman JS**, Berggren P, & Dulvy NK. Tropical rays are intrinsically more sensitive to overfishing than the temperate skates. *Biological Conservation, 281, 110003.*
+
+2023
+:   Thorson J, Maureaud A, Frelat R, Mérigot B, **Bigman JS**, Friedman S, Palomares M, Pinsky M, Price S, Wainwright P. Identifying direct and indirect associations among traits by merging phylogenetic comparative methods and structural equation models. *Methods in Ecology and Evolution, 14:1259--1275.*
+
+2023
+:   **Bigman JS,** Wegner NC, & Dulvy NK. Revisiting a central prediction of the Gill Oxygen Limitation Theory: Gill area index and growth performance. *Fish and Fisheries, 24(3):*354-366
+
+2022
+:   Chen Z, **Bigman JS**, Xian W, Liang C, Chu E, and Pauly. D. The ratio of length at first maturity to maximum length in marine and freshwater fish. *Journal of Fish Biology,* 101(2), 400-407*.*
+
+2021
+:   **Bigman JS**, M'Gonigle LK, Wegner NC, & Dulvy NK. Respiratory capacity is twice as important as temperature in driving patterns of metabolic rate across the vertebrate tree of life*. Science Advances, 7: eabe5163.*
+
+2021
+:   Wong S\*, **Bigman JS**, & Dulvy NK. The metabolic pace of life histories across fishes. *Proceedings of the Royal Society B,* 288 (1953), 20210910.
+
+2021
+:   Wong S\*, **Bigman JS**, Yopak K, & Dulvy NK. The scaling of gill surface area and brain size in the blacktip shark (*Carcharhinus limbatus*). *Journal of Fish Biology. 99(3):990-998.*
+
+2020
+:   VanderWright WJ\*, **Bigman JS**, Elcombe C\*, & Dulvy NK. Gill slits provide a window into the respiratory physiology of sharks. *Conservation Physiology, 8(1), coaa102.*
+
+2019
+:   Lyons K, **Bigman JS**, Kacev D, Mull CG, Carlisle AB, Imhoff JL, Anderson JM, Weng KC, Galloway AS~,~ Cave E, Gunn TR, Lowe CG, Brill RW, & Bedore CN. Bridging disciplines to advance elasmobranch conservation: applications of physiological ecology. *Conservation Physiology*, *7(1), coz011.*
+
+2018
+:   **Bigman JS,** Pardo SA, Prinzing TS\*, Dando M, Wegner NC, & Dulvy NK. Ecological lifestyles and the scaling of shark gill surface area. *Journal of Morphology*, 279(12), 1716-1724.
+
+2017
+:   Carlisle AB, Litvin SY, Madigan DJ, Lyons K, **Bigman JS,** Ibarra M, & Bizzarro JJ. 2017. Interactive effects of urea and lipid content confound stable isotope analysis in elasmobranch fishes. *Canadian Journal of Fisheries and Aquatic Sciences* 74:419-428.
+
+2016
+:   **Bigman JS**, Knuckey JDS, & Ebert DA. 2016. Color aberrations in Chondrichthyan fishes: first records in the genus Bathyraja. *Marine Biodiversity*, 46:579-587.
+
+2014
+:   Carlisle AB, Goldman KJ, Litvin SY, Madigan DJ, **Bigman JS**, Swithenbank AM, Kline TC, & Block BA. Stable isotope analysis of vertebrae reveals ontogenetic changes in habitats in an endothermic pelagic shark. *Proceedings of the Royal Society Biology*, 282:20141446.
+
+
+## Manuscripts Under Review and Preprints
+
+*preprint*
+:   Thorson JT, **Bigman JS**, Monnahan CC, Rogers LA. Falsifying causal hypotheses in time series models with conditional-independence tests. DOI: [10.32942/X29627](https://doi.org/10.32942/X29627).
+
+*preprint*
+:   Woodstock MS and **Bigman JS**. The scaling discrepancy between population consumption (Q/B) and individual daily ration. <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5934319>
+
+*in review*
+:   **Bigman JS,** Johnson KF, Ward EJ, Boettiger C. {fishprior}: an R package for incorporating trait variability in ecological and population modeling. *PeerJ.*
+
+*in review*
+:   **Bigman JS**, Thorson JT, Large SI, Shotwell SK, Monnahan CC, Gonzalez S, Wise S. Dynamic structural equation models for ecosystem-based fisheries management: case studies and a practical guide. *Fish and Fisheries.*
+
+*in review*
+:   Vázquez-Aguilar CI, Malpica-Cruz L, Santana-Morales O, Hoyos-Padilla EM, and **Bigman JS**. Elucidating metabolic rate in wild white sharks in the Northeastern Pacific. *Environmental Biology of Fishes*.
+
+## Policy Documents, Technical Reports, and Other Publications
+
+Shotwell, S.K., **J. Bigman**, and R. Dame. 2026. Appendix 7A. Ecosystem and Socioeconomic Profile of the arrowtooth flounder stock in the Gulf of Alaska. In: Shotwell, S.K., G.D. Adams, D.H. Hanselman. 2026. Assessment of the arrowtooth flounder stock in the Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, AK. Available from <https://www.npfmc.org/library/safe-reports/>.
+
+Shotwell, S.K., **J. Bigman**, and R. Dame. 2025. Appendix 7A. Ecosystem and Socioeconomic Profile of the arrowtooth flounder stock in the Gulf of Alaska. In: Shotwell, S.K., G.D. Adams, D.H. Hanselman, J. Sullivan. 2025. Assessment of the arrowtooth flounder stock in the Gulf of Alaska. North Pacific Fishery Management Council, Anchorage, AK. Available from <https://www.npfmc.org/library/safe-reports/>.
+
+Marshall A, Barreto R, **Bigman JS,** Carlson J, Fernando D, Fordham S, Francis MP, Herman K, Jabado RW, Liu KM, Pardo SA, Rigby CL, Romanov E, Smith WD, & Walls RHL. *Mobula thurstoni*. The IUCN Red List of Threatened Species 2019: e.T60200A124451622
+
+**Bigman JS**, Ebert DA, & Goldman KJ. *Squalus suckleyi*. The IUCN Red List of Threatened Species 2016: e.T195488A2382480.
+
+**Bigman JS**, Ebert DA, Robinson HJ, & Cailliet GM. *Raja stellulata*. The IUCN Red List of Threatened Species 2016: T161629A80677268.
+
+**Bigman JS**, Ebert DA, Huveneers C, & Kyne PM. *Centrophorus westraliensis*. The IUCN Red List of Threatened Species 2015: e.T195485A68615179.
+
+**Bigman JS**, Ebert DA, & Kyne PM. *Dipturus wengi*. The IUCN Red List of Threatened Species 2015: e.T195453A68621850.
+
+**Bigman JS** & Ebert DA. *Squalus acutirostris*. The IUCN Red List of Threatened Species 2012: e.T195486A2382473.
+
+## Publication Metrics
+
+Citations: 934 · h-index: 15 · i10-index: 21
+
+# Research Software and Code
+
+## R Packages — Lead or Collaborative Development
+
+[`fishprior`](https://github.com/NOAA-FIMS/fishprior) — R package for incorporating trait variability in ecological and population modeling. [Documentation](https://noaa-fims.github.io/fishprior/).
+
+## Selected Reproducible Research Code
+
+2026
+:   Age-specific spatiotemporal modeling of fish body size and environmental drivers. [GitHub](https://github.com/jennybigman/size-at-age) | [DOI: 10.5281/zenodo.17038970](https://doi.org/10.5281/zenodo.17038970).
+
+2023
+:   Climate-driven projections of Pacific cod thermal spawning habitat. [GitHub](https://github.com/jennybigman/Pcod-Bering-Sea) | [DOI: 10.5281/zenodo.10552668](https://doi.org/10.5281/zenodo.10552668).
+
+2023
+:   Bayesian comparative modeling of gill surface area, growth, and activity across fishes. [GitHub](https://github.com/jennybigman/gill-surface-area-max-size-growth) | [DOI: 10.5281/zenodo.18236121](https://doi.org/10.5281/zenodo.18236121).
+
+2023
+:   Revisiting a central prediction of the Gill Oxygen Limitation Theory: gill area index and growth performance. [GitHub](https://github.com/jennybigman/revisiting-the-GOLT) | [DOI: 10.5281/zenodo.7631136](https://doi.org/10.5281/zenodo.7631136).
+
+2021
+:   Bayesian phylogenetic comparative modeling of respiratory capacity and metabolic rate across vertebrates. [GitHub](https://github.com/jennybigman/scaling-of-respiratory-surface-area-and-metabolic-rate-across-vertebrates) | [DOI: 10.5281/zenodo.25544194](https://doi.org/10.5281/zenodo.25544194).
+
+2018
+:   Ecological lifestyles and the scaling of shark gill surface area. [GitHub](https://github.com/jennybigman/Ecological-lifestyles-and-the-scaling-of-shark-gll-surface-area) | [DOI: 10.5281/zenodo.25544208](https://doi.org/10.5281/zenodo.25544208).
+
+## Tutorials
+
+2026
+:   [Skill Building in R (MAST476/667)](https://github.com/fall2026-skill-building-in-R) — GitHub organization housing course materials, tutorials, and exercises for data science and statistical modeling in R.
+
+2022
+:   [Introduction to Data Wrangling, Visualization, and Analysis in R](https://github.com/jennybigman/Introduction-to-data-wrangling-plotting-and-analysis-in-Rstudio) — workshop materials and exercises.
+
+<!-- Add R Packages — Contributor when you have entries. -->
+
+# Research Grants and Funding
+
+## Research Grants
+
+2026
+:   University of Delaware Foundation Strategic Initiative (55,000 USD)
+
+2021
+:   NSF Postdoctoral Research Fellowship in Biology (138,000 USD)
+
+2021
+:   National Research Council (NRC) Postdoctoral Fellowship (90,000 USD)
+
+
+
+## Training Fellowships
+
+2014
+:   Sea Grant Fellowship, State of California (41,000 USD)
+
+# Awards and Honors
+
+## Professional and Academic Honors
+
+2022
+:   Genie Clark Special Recognition Award ([about award](https://elasmo.org/awards-and-funding/eugenie-clark-award); \$2,500 USD)
+
+
+## Graduate and Undergraduate Fellowships and Scholarships
+
+2020
+:   Graduate Fellowship, SFU (6,500 CAD)
+
+2019
+:   Graduate Fellowship, SFU (6,500 CAD)
+
+2018
+:   President's PhD Scholarship, SFU (6,500 CAD)
+
+2018
+:   Glen Geen Marine Biology Scholarship, SFU (1,100 CAD)
+
+2018
+:   Graduate Fellowship, SFU (6,500 CAD)
+
+2017
+:   Graduate Fellowship, SFU (6,500 CAD)
+
+2016
+:   Graduate Fellowship, SFU (6,500 CAD)
+
+2016
+:   J. Abbott and M. Fretwell Fisheries Scholarship (6,100 CAD)
+
+2013
+:   CSU Council on Affairs, Science, and Technology (COAST) Award for Graduate Student in Marine Science (3,000 USD)
+
+2012
+:   COAST Award for Graduate Student in Marine Science (3,000 USD)
+
+2012
+:   David and Lucile Packard Foundation Research and Travel Grant (1,000 USD)
+
+2011
+:   Earl and Ethyl Myers Oceanographic Trust Grant (500 USD)
+
+2010
+:   Signe Lund Memorial Scholarship, MLML (1,000 USD)
+
+2009
+:   Shishko Award for top five students in UNCW Marine Biology (7,500 USD)
+
+2008
+:   Shishko Award for top five students in UNCW Marine Biology (7,500 USD)
+
+2008
+:   Anderson Scholarship, Mote Marine Laboratory (700 USD)
+
+2008
+:   SMART Grant (National Science and Mathematics Access to Retain Talent) (4,000 USD)
+
+2007
+:   Shishko Award for top five students in UNCW Marine Biology (7,500 USD)
+
+2007
+:   SMART Grant (4,000 USD)
+
+## Travel and Minor Research Awards
+
+2020
+:   Travel and Minor Research Award, SFU (500 CAD)
+
+2019
+:   Travel and Minor Research Award, SFU (500 CAD)
+
+2018
+:   Travel and Minor Research Award, SFU (500 CAD)
+
+2018
+:   American Elasmobranch Member Travel Award (1,000 USD)
+
+2017
+:   Graduate International Research Travel Award, SFU (4,000 CAD)
+
+2016
+:   Travel and Minor Research Award, SFU (650 CAD)
+
+2013
+:   COAST Travel Award for Graduate Student in Marine Science (750 USD)
+
+2012
+:   COAST Travel Award for Graduate Student in Marine Science (750 USD)
+
+2012
+:   American Elasmobranch Society Student Travel Award (500 USD)
+
+# Invited Talks and Seminars
+
+2026
+:   Dynamic structural equation models for ecosystem-based fisheries management: case studies and a practical guide. Science Before Statistics Training, NOAA Northeast Fisheries Science Center, Woods Hole, MA.
+
+2025
+:   Climate-ready fisheries and my (small) role in this. Presentation to the Department of Fisheries and Oceans and NOAA Fisheries Pacific Climate and Fisheries Working Group.
+
+2025
+:   Bridging macroecology and fisheries science to understand how fish will fare in a changing climate. NOAA Office of Science and Technology Seminar.
+
+2025
+:   Bridging fisheries science and ecological theory to understand fish in a changing climate. University of Delaware School of Marine Science and Policy Seminar.
+
+2024
+:   Bridging macroecology and fisheries science to understand how fish will fare in a changing climate. NOAA Fisheries Alaska Science Center, Groundfish Seminar Series.
+
+2023
+:   Considerations and approaches for bias correction in integrated climate projection modeling. ACLIM GOACLIM Annual Meeting, Seattle, WA.
+
+2022
+:   The connection among physiology, ecology, and life histories from a macroecological perspective in sharks and other vertebrates. University of Alaska Fairbanks, Fisheries and Ocean Sciences Seminar.
+
+2021
+:   A macroecological perspective on the relationships among ecology, physiology, and life histories. EcoFOCI seminar, Alaska Fisheries Science Center, NOAA Fisheries.
+
+2017
+:   Macroecology and macrophysiology. Department of Biology, University of North Florida, Jacksonville, FL, USA.
+
+# Selected Conference Presentations (Last 5 Years)
+
+*\* Graduate or undergraduate mentee*
+
+2026
+:   Reinsvold RH\*, Rogers LA, Ward EJ, Anderson SC, **Bigman JS**. Investigating synchrony in fish biomass trends across the West Coast of North America. Oral presentation at the annual meeting of the North Pacific Marine Science Organization (PICES). Nanaimo, B.C., Canada. 
+
+2026
+:   Helms M\*, Townsend H, Klasky R, Woodstock M, **Bigman JS,** Quinlan J. A coupled agent-based model for evaluating ecosystem-based fisheries management scenarios under changing ocean conditions. Oral presentation at the annual meeting of the Mid-Atlantic Chapter of the American Fisheries Society. Cape May, NJ. 
+
+2026
+:   **Bigman JS**, Thorson JT, Large SI, Shotwell SK, Monnahan CC, Gonzalez S, Wise S. Dynamic structural equation models for ecosystem-based fisheries management: case studies and a practical guide. Oral presentation at the annual meeting of the Mid-Atlantic Chapter of the American Fisheries Society. Cape May, NJ.
+
+2026
+:   Kristiansen T, **Bigman JS**, Laurel B, Rogers LA, Koval G, Miller J, Hauser L. Identifying bottlenecks across life stages for Pacific cod under climate change. Oral presentation at the Alaska Marine Science Symposium. Anchorage, AK.
+
+2026
+:   Karp MA, Bryan MD, McGilliard CR, **Bigman JS**, Barbeaux SJ, Curti KL, Field JC, Haltuch MA, Hulson PJF, Ianelli JN, Miller TJ, Sagarese SR, and Spies I. Integrating environmental considerations in the stock assessment process: Lessons learned from U.S. case studies and future directions. Oral presentation at the ICES Annual Science Conference, Brest, France.
+
+2026
+:   Havron AH, Karp MA, Li B, **Bigman JS**, Woodstock M, Chagaris D, Shotwell SK. Evaluating the relative predictive performance of random effects versus environmental covariates in fisheries population models. Oral presentation at the International Statistical Ecology Conference. Mérida, México.
+
+2026
+:   Goldberg SJ\*, **Bigman JS**, Coffey DM, Oliver MJ, Carlisle AB. Investigating Niche Partitioning and the Spatiotemporal Distributions of Three Skate Species off the Atlantic Coast of New Jersey, USA. Oral presentation at the American Elasmobranch Society Annual Meeting, New Orleans, USA.
+
+2026
+:   Stazzone R\* and **Bigman JS.** Trends of fish biomass and temperature in the eastern Bering Sea. Oral presentation. University of Delaware.
+
+2026
+:   VanderWright WJ, **Bigman** JS, Dulvy NK. Temperature, oxygen, offspring size, and population growth rate across sharks. Oral presentation at the Sharks International Scientific Meeting, Sri Lanka.
+
+2025
+:   **Bigman JS**. How fish and fisheries will fare in a changing climate. Oral presentation at the Mid-Atlantic Chapter of the American Fisheries Society annual meeting.
+
+2025
+:   **Bigman JS**, Barnett LK, Oke K, Laurel B, Kearney K, Holsman K, Pilcher D, Hermann A, Cheng W, Rogers L. Can the temperature-size rule explain changes in body size across ages? Walleye Pollock Workshop, NOAA AFSC.
+
+2024
+:   **Bigman JS**, Barnett LK, Oke K, Laurel B, Kearney K, Holsman K, Pilcher D, Hermann A, Cheng W, Rogers L. Can the temperature size rule help us predict fisheries productivity in a changing climate. PICES Annual Science Conference, Honolulu, HI.
+
+2023
+:   **Bigman JS**, Barnett LK, Oke K, Laurel B, Kearney K, Holsman K, Pilcher D, Hermann A, Cheng W, Rogers L. Can the temperature size rule help us predict fisheries productivity in a changing climate. PICES Annual Science Conference, Seattle, WA.
+
+2022
+:   **Bigman JS**, Laurel B, Kearney K, Hermann A, Holsman K, Cheng W, & Rogers LA. Predicting Pacific cod spawning habitat in a changing climate. ESSAS annual meeting, Seattle, WA.
+
+2022
+:   Bigman JS, Rogers, LA, and Laurel B. Using the Bering 10k ROMS to predict changes in fish distributions, life histories, and demography. Alaska Climate Integrated Modeling Retreat, Seattle, WA.
+
+2022
+:   Bigman JS, Rogers LA, Laurel B, Barnett B. Can the temperature-size rule help us predict fisheries productivity? ICES Annual Science Conference, Dublin, Ireland.
+
+2022
+:   Bigman JS, Rogers LA, and Laurel B. Predicting Pacific cod spawning habitat in a changing climate. Alaska Marine Science Symposium, Virtual.
+
+2021
+:   Bigman JS, Rogers LA, and Laurel B. Predicting Pacific cod spawning habitat in a changing climate. Coastal Cod Symposium, NOAA Fisheries, Virtual.
+
+
+# Teaching Experience
+
+## University Courses
+
+2026
+:   (Fall 2026) MAST476/667: Skill Building in R. Designing new R-centered course to teach coding, data science, and statistics in R to undergraduate and graduate students
+
+2026
+:   (Spring 2026) MAST316 -- Marine Ecology. University of Delaware. 
+
+2015
+:   TA, BISC 309 Conservation Biology, SFU
+
+## Guest Lectures
+
+2016
+:   How physiology can save species. Environmental Physiology of Animals (BISC 445), SFU.
+
+2015–2020
+:   Urbanization and sustainability of the Sacramento-San Joaquin. Conservation Biology (BISC 309), SFU.
+
+## Workshops and Short Courses
+
+2022
+:   Introduction to Data Wrangling, Visualization, and Analysis in R. Workshop, Georgia Southern University.
+
+2015
+:   Lecturer, Reform of Education in Sustainability in Urban Environments (RESCUE) Workshop, Lecce, Italy.
+
+## Teaching Professional Development
+
+University of Delaware, Elevate Track A: Elevate with UD Digital Skills course (Canvas)
+
+2020–present
+:   Certified Carpentries Instructor (https://carpentries.org/)
+
+# Student Mentoring and Advising
+
+## Graduate Students
+
+Fall 2026
+:   R. Jeannine Doyle, M.S. Student (2026 Marian R. Okie Fellowship)
+
+## Undergraduate Students
+
+Summer 2026
+:   Robert H. Reinsvold (REU Student)
+
+## High School Students
+
+Fall 2025
+:   Riley Stazzone
+
+## Graduate Student Advisory Committees
+
+2023–present
+:   Rachel Aitchinson, SFU PhD Student
+
+2023–present
+:   Claudia Vázquez, Instituto de Investigaciones Oceanológicas PhD Student
+
+2021–present
+:   Wade VanderWright, SFU PhD Student
+
+2021–present
+:   Caroline Wiernicki, University of Delaware PhD Student
+
+## Informal Mentoring
+
+Cayley Elcombe (undergraduate student, SFU); Sarah Gravel (graduate student, SFU); Brianna Hall (graduate student, Georgia Southern University); Emily Merlo (undergraduate student, SFU); Maddie Millward (undergraduate student, SFU); Tanya Prinzing (undergraduate and graduate student, SFU); Serena Wong (graduate student, SFU); Wade VanderWright (undergraduate and subsequently laboratory technician, SFU)
+
+# Professional Service
+
+## Symposia and Conference Organization
+
+2026
+:   Co-convener, *Ecological impacts of warming-induced changes in organismal body sizes*, ICES Annual Science Conference, Brest, France
+
+## Professional Society Service
+
+2019–2021
+:   Elected member, Equity and Diversity Committee, American Elasmobranch Society (AES).
+
+—
+:   Member, Student Affairs Committee, AES.
+
+2015–2017
+:   Elected Treasurer, Regional Executive Committee, American Fisheries Society (AFS).
+
+## University and Departmental Service
+
+2025–present
+:   Member, Graduate Curriculum Committee, School of Marine Science and Policy, University of Delaware
+
+2015–2017
+:   elected member, SFU Biological Students' Caucus, Departmental Scholarship Committee
+
+## Science Communication
+
+2010–2012
+:   Editor, Pacific Shark Research Center (PSRC) "Featured Elasmobranch" blog, MLML
+
+## Journal Peer Review
+
+*African Journal of Marine Science; Canadian Journal of Fisheries and Aquatic Sciences; Communications Biology, Ecography, Ecological Modeling, Ecology, Ecosphere, Fish and Fisheries, Global Change Biology, Global Ecology and Biogeography, ICES Journal of Marine Science, Journal of Biogeography, Journal of Fish Biology, Marine Biodiversity Records, Marine and Freshwater Research, Marine Ecology Progress Series, Progress in Oceanography, Science, SFU Undergraduate Journal*
+
+# Professional Affiliations
+
+2008–present
+:   Member, American Elasmobranch Society (AES)
+
+2015–present
+:   Member, American Fisheries Society (AFS)
+
+2015–present
+:   Member, American Society of Ichthyologists and Herpetologists (ASIH)
+
+2017–present
+:   Member, Society for Integrative and Comparative Biology (SICB)
+
+# Additional Research Experience
+
+2013–2014
+:   Research Assistant, Alaskan skate trophic ecology study, University of Washington
+
+2012–2013
+:   Scientific Revisor, [Sharks of the World Catalogue, Vol 1]{.underline}. Food and Agriculture Organization of the United Nations (FAO)
+
+2012
+:   Research Assistant, Monterey Bay Food Web Study, Idaho State University
+
+2011–2013
+:   Research Technician, Basking Shark sightings network, Moss Landing Marine Laboratories (MLML) and NOAA Fisheries
+
+2011–2012
+:   Research Assistant, Salmon Shark, *Lamna ditropis*, movement study, MLML and Hopkins Marine Station
+
+2011–2012
+:   Research Technician, Geological Oceanography Laboratory, MLML
+
+2011
+:   Research Volunteer, Fishery Resource Analysis and Monitoring Division, NOAA Northwest Fisheries Science Center, Newport, OR
+
+2009–2012
+:   Research Assistant, Life history of sharks and rays, PSRC, MLML
+
+2009
+:   Volunteer fisheries biologist, California Collaborative Fisheries and Research, MLML
+
+2008
+:   Research Volunteer, Dolphin Research Program, Mote Marine Laboratory (MML)
+
+2008
+:   Research Intern, Sea Turtle Conservation and Research Program, MML
+
+2006–2009
+:   Research technician, Benthic Ecology Laboratory, University of North Carolina Wilmington
