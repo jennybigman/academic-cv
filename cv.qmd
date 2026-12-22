@@ -1,0 +1,41 @@
+---
+title: "Your Name"
+format:
+  pdf:
+    pdf-engine: pdflatex
+    include-in-header: cv-style.tex
+    geometry: margin=0.8in
+    fontsize: 10pt
+    colorlinks: true
+---
+
+Your department and institution\
+Your email · Your website
+
+## Education
+
+- **Degree**, Institution, Year. Dissertation: Title.
+
+## Academic Appointments
+
+- **Position**, Institution, Years.
+
+## Research Interests
+
+List your research interests here.
+
+## Publications
+
+- Author(s). Year. “Title.” *Journal or publisher*.
+
+## Funding
+
+- Project title, funder, role, amount, and years.
+
+## Teaching
+
+- Course, institution, and years.
+
+## Service
+
+- Role, organization, and years.
