@@ -1,0 +1,89 @@
+% Layout control for the academic CV.
+% Edit dimensions here, not individual entries.
+
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{needspace}
+\usepackage{etoolbox}
+
+% Colors
+\definecolor{CVInk}{HTML}{172D3C}
+\definecolor{CVRule}{HTML}{9FAAB2}
+
+% Section formatting
+\titleformat{\section}
+  {\large\bfseries\color{CVInk}}{}{0pt}{}
+  [\vspace{1pt}\color{CVRule}\titlerule]
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{CVInk}}{}{0pt}{}
+
+\titlespacing*{\section}{0pt}{11pt}{4pt}
+\titlespacing*{\subsection}{0pt}{7pt}{3pt}
+
+% Paragraph and list spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+\setlist[description]{
+  style=multiline,
+  align=left,
+  leftmargin=1.05in,
+  labelwidth=0.93in,
+  labelsep=0.12in,
+  font=\normalfont,
+  itemsep=1.7pt,
+  topsep=1pt,
+  parsep=1pt,
+  partopsep=0pt
+}
+
+\providecommand{\tightlist}{}
+\renewcommand{\tightlist}{
+  \setlength{\itemsep}{1.7pt}
+  \setlength{\parskip}{0pt}
+}
+
+% Page layout
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\setlength{\headheight}{13pt}
+
+% CV update date
+\newcommand{\cvupdated}{Updated December 2026}
+
+% Footer formatting
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small Jennifer Sarah Bigman}
+\fancyfoot[C]{\small\textcolor{gray}{\cvupdated}}
+\fancyfoot[R]{\small\thepage}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Consistent footer on the first page
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[L]{\small Jennifer Sarah Bigman}
+  \fancyfoot[C]{\small\textcolor{gray}{\cvupdated}}
+  \fancyfoot[R]{\small\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+% Compact title, no automatic date
+\makeatletter
+\renewcommand{\maketitle}{
+  \noindent{\LARGE\bfseries\color{CVInk}\@title\par}
+  \vspace{5pt}
+}
+\makeatother
+
+% Keep section headings with at least a few lines
+% of following content
+\pretocmd{\section}{\Needspace{8\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{4\baselineskip}}{}{}
